@@ -4,6 +4,11 @@
   "description": "Chrome extension: paste CSV, get JSON.",
   "type": "module",
   "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
     "zip": "cd src && zip -r ../csv-to-json-extension.zip . -x '*.DS_Store'"
+  },
+  "devDependencies": {
+    "vitest": "^1.6.0"
   }
 }

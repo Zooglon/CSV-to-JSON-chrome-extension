@@ -24,6 +24,16 @@ package.json
 
 After editing any file in `src/`, hit the refresh icon on the extension's card in `chrome://extensions` to pick up changes.
 
+## Run tests
+
+```
+npm install
+npm test
+```
+
+Uses [Vitest](https://vitest.dev/). Tests only cover `csv.js` — the pure functions — since `popup.js` is just DOM glue and not worth mocking.
+
+
 ## Package for distribution
 
 ```
