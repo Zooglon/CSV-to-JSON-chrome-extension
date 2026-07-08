@@ -1,0 +1,9 @@
+{
+  "name": "csv-to-json-extension",
+  "version": "1.0.0",
+  "description": "Chrome extension: paste CSV, get JSON.",
+  "type": "module",
+  "scripts": {
+    "zip": "cd src && zip -r ../csv-to-json-extension.zip . -x '*.DS_Store'"
+  }
+}
