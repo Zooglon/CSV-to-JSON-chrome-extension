@@ -1,0 +1,9 @@
+{
+    "manifest_version": 3,
+    "name": "CSV to JSON",
+    "version": "1.0",
+    "description": "Paste CSV, get JSON. No cloud, no tracking.",
+    "action": {
+        "default_popup": "csv_to_json.html"
+    }
+}

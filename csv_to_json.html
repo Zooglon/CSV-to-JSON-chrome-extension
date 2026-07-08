@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <style>
+        body {
+            width: 420px;
+            font-family: -apple-system, sans-serif;
+            padding: 10px;
+        }
+
+        textarea {
+            width: 100%;
+            box-sizing: border-box;
+            font-family: monospace;
+            font-size: 12px;
+        }
+
+        #input {
+            height: 110px;
+        }
+
+        #output {
+            height: 160px;
+        }
+
+        .row {
+            display: flex;
+            gap: 8px;
+            margin: 8px 0;
+        }
+
+        button {
+            flex: 1;
+            padding: 6px;
+            cursor: pointer;
+        }
+
+        label {
+            font-size: 12px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        #status {
+            font-size: 11px;
+            color: #666;
+            height: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <textarea id="input" placeholder="Paste CSV here (from Google Sheets, Excel, etc.)"></textarea>
+
+    <div class="row">
+        <label><input type="checkbox" id="hasHeader" checked>Data has header row</label>
+        <label><input type="checkbox" id="autoType" checked> Auto-detect numbers/booleans</label>
+    </div>
+
+    <div class="row">
+        <button id="convert">Convert →</button>
+    </div>
+
+    <textarea id="output" readonly placeholder="JSON output appears here"></textarea>
+
+    <div class="row">
+        <button id="copy">Copy JSON</button>
+        <button id="download">Download .json</button>
+    </div>
+    <div id="status"></div>
+
+    <script src="csvParser.js"></script>
+</body>
+
+</html>
